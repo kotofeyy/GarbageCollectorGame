@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bifd40eqtm0mn"]
+
+[ext_resource type="Texture2D" uid="uid://bftlne8ibuwmv" path="res://sprites/packet.png" id="1_paxmq"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1413374285]
+collision_mask = 3
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=796502308]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_paxmq")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1834052329]
+polygon = PackedVector2Array(-33, -9, -24, -22, -3, -31, -11, -38, -5, -48, 1, -40, 6, -43, 11, -37, 10, -30, 22, -25, 32, -18, 39, -2, 43, 16, 47, 22, 37, 31, 20, 39, -7, 41, -36, 33, -46, 25, -38, 2)
