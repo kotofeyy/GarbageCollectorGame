@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://da7pgqc4ic5u1"]
+
+[ext_resource type="Script" uid="uid://iy0a1c0wrke8" path="res://code/main.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://vixlwmabyxca" path="res://code/garbage_spawner.gd" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bd14akanm4o1w" path="res://scenes/garbages/cup.tscn" id="3_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://b4khunaf7a3n8" path="res://icon.svg" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://dra812rq08f6o" path="res://scenes/garbages/paper.tscn" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bifd40eqtm0mn" path="res://scenes/garbages/bag.tscn" id="4_tefeu"]
+[ext_resource type="PackedScene" uid="uid://c127ynayv51nr" path="res://scenes/hole.tscn" id="7_o6xl0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
+size = Vector2(64, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o6xl0"]
+size = Vector2(1169, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tipki"]
+size = Vector2(20, 662)
+
+[node name="Main" type="Node2D" unique_id=948221130]
+script = ExtResource("1_0wfyh")
+
+[node name="GarbageSpawner" type="Node2D" parent="." unique_id=2111601283]
+script = ExtResource("2_sugp2")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=350664182]
+gravity_scale = 0.0
+angular_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1181002243]
+rotation = 1.5707964
+scale = Vector2(2, 1)
+shape = SubResource("RectangleShape2D_0wfyh")
+
+[node name="TextureRect" type="TextureRect" parent="RigidBody2D" unique_id=1539996795]
+offset_top = -64.0
+offset_right = 128.0
+offset_bottom = 64.0
+scale = Vector2(0.16, 1)
+pivot_offset = Vector2(-12.47, 64)
+texture = ExtResource("3_tbgi4")
+
+[node name="Cup" parent="." unique_id=1068368617 instance=ExtResource("3_jyhfs")]
+position = Vector2(235, 301)
+
+[node name="Paper" parent="." unique_id=375380483 instance=ExtResource("4_tbgi4")]
+position = Vector2(578, 329)
+
+[node name="RigidBody2D2" parent="." unique_id=1413374285 instance=ExtResource("4_tefeu")]
+position = Vector2(401, 375)
+
+[node name="Hole" parent="." unique_id=1291055607 instance=ExtResource("7_o6xl0")]
+position = Vector2(578, 329)
+
+[node name="ScreenBorders" type="StaticBody2D" parent="." unique_id=939081994]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenBorders" unique_id=1883650567]
+position = Vector2(578, -9)
+shape = SubResource("RectangleShape2D_o6xl0")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="ScreenBorders" unique_id=1272107511]
+position = Vector2(-10, 323)
+shape = SubResource("RectangleShape2D_tipki")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="ScreenBorders" unique_id=1608625083]
+position = Vector2(1163, 321)
+shape = SubResource("RectangleShape2D_tipki")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="ScreenBorders" unique_id=208677484]
+position = Vector2(578, 658)
+shape = SubResource("RectangleShape2D_o6xl0")

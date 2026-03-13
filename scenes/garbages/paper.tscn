@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dra812rq08f6o"]
+
+[ext_resource type="Texture2D" uid="uid://bx5srvw4ffmcl" path="res://sprites/paper.png" id="1_ywcbb"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=2142044187]
+collision_mask = 3
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=913346396]
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-159.99998, -99.99999, -129.99998, -119.999985, -89.99999, -159.99998, -49.999996, -179.99998, 19.999998, -219.99998, 79.99999, -219.99998, 109.99999, -209.99998, 169.99998, -149.99998, 219.99998, -99.99999, 209.99998, -49.999996, 159.99998, 9.999999, 99.99999, 49.999996, 89.99999, 99.99999, 49.999996, 129.99998, -9.999999, 149.99998, -59.999992, 149.99998, -89.99999, 189.99998, -119.999985, 189.99998, -169.99998, 139.99998, -179.99998, 89.99999, -209.99998, 39.999996, -189.99998, -9.999999, -209.99998, -49.999996, -199.99998, -89.99999, -179.99998, -79.99999)
+
+[node name="Paper" type="Sprite2D" parent="." unique_id=375380483]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_ywcbb")

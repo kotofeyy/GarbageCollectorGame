@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bd14akanm4o1w"]
+
+[ext_resource type="Texture2D" uid="uid://k8kgki0q1tok" path="res://sprites/cup.png" id="1_wax3b"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=325132795]
+collision_mask = 3
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=466836902]
+scale = Vector2(0.099999994, 0.099999994)
+polygon = PackedVector2Array(-229.99998, -109.99999, -179.99998, -149.99998, -139.99998, -169.99998, -119.999985, -159.99998, -99.99999, -159.99998, -69.99999, -129.99998, 289.99997, -9.999999, 309.99997, 59.999992, 269.99997, 169.99998, 249.99997, 179.99998, 19.999998, 179.99998, -149.99998, 179.99998, -179.99998, 189.99998, -219.99998, 169.99998, -289.99997, 99.99999, -289.99997, 29.999996, -269.99997, -49.999996, -259.99997, -69.99999)
+
+[node name="Cup" type="Sprite2D" parent="." unique_id=1068368617]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_wax3b")
